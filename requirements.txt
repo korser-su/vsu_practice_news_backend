@@ -1,0 +1,4 @@
+fastapi
+sqlmodel
+asyncpg
+pydantic_settings
