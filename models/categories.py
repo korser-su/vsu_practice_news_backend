@@ -12,7 +12,7 @@ from sqlmodel import SQLModel, Field, Relationship  # ORM
 class ArticleCategoryNews(SQLModel, table=True):
     """
     Link-таблица many-to-many между articles и categories_news
-    Таблица: article_categories_news
+    Таблица: article_categories_news.
     """
 
     __tablename__ = "article_categories_news"

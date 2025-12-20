@@ -30,7 +30,7 @@ class TagArticle(SQLModel, table=True):
 
 
 class Tag(SQLModel, table=True):
-    """Тег статьи"""
+    """Тег статьи."""
 
     __tablename__ = "tags"
 

@@ -10,7 +10,7 @@ from sqlmodel import SQLModel, Field, Relationship  # ORM
 
 
 class Rating(SQLModel, table=True):
-    """Оценка для статьи/комментария"""
+    """Оценка для статьи/комментария."""
 
     __tablename__ = "rating"
 

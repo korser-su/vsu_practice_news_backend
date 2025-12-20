@@ -10,7 +10,7 @@ from sqlmodel import SQLModel, Field, Relationship  # ORM
 
 
 class Comment(SQLModel, table=True):
-    """Комментарий к статье (с поддержкой дерева ответов)"""
+    """Комментарий к статье (с поддержкой дерева ответов)."""
 
     __tablename__ = "comments"
 

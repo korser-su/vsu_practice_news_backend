@@ -9,7 +9,7 @@ from sqlmodel import SQLModel, Field, Relationship  # ORM
 
 
 class Code(SQLModel, table=True):
-    __tablename__ = "codes"  # Имя таблицы
+    __tablename__ = "codes"
 
     id: Optional[int] = Field(default=None, primary_key=True)  # PK
 

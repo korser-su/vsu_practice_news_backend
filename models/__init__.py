@@ -1,5 +1,5 @@
 """
-Пакет models
+Пакет models.
 """
 
 from .users import User

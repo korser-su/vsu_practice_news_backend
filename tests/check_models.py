@@ -8,7 +8,7 @@ async def check_models():
     # SQLite в памяти — БД создаётся на лету
     engine = create_async_engine(
         "sqlite+aiosqlite:///:memory:",
-        echo=True,  # SQL
+        echo=True,
     )
 
     # Создаём все таблицы

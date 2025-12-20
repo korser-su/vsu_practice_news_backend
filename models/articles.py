@@ -29,7 +29,7 @@ class Article(SQLModel, table=True):
     deleted_at: Optional[datetime] = Field(default=None, index=True)  # Soft delete
 
     # ===== Relationships =====
-    author: Optional["User"] = Relationship(back_populates="articles")  # Автор (User)
+    author: Optional["User"] = Relationship(back_populates="articles")  # Автор
 
     # Категории
     category_links: List[ArticleCategoryNews] = Relationship(back_populates="article")  # link-таблица

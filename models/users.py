@@ -10,7 +10,7 @@ from sqlmodel import SQLModel, Field, Relationship  # SQLModel: ORM + Pydantic
 
 
 class User(SQLModel, table=True):
-    __tablename__ = "users"  # Имя таблицы
+    __tablename__ = "users"
 
     # --- PK ---
     id: Optional[int] = Field(default=None, primary_key=True)
