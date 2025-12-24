@@ -2,3 +2,7 @@ fastapi
 sqlmodel
 asyncpg
 pydantic_settings
+pyjwt
+pwdlib
+pydantic
+sqlalchemy
